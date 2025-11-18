@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "166983136345",
+    "project_id": "catapp-abf9e",
+    "storage_bucket": "catapp-abf9e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:166983136345:android:14c1662ecca1804f39ad48",
+        "android_client_info": {
+          "package_name": "com.app.catag24"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWPrj7y5LTIkDK-KyBtFcA53ky-LgvU-4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:166983136345:android:df1502f513dbb75439ad48",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWPrj7y5LTIkDK-KyBtFcA53ky-LgvU-4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
